@@ -1,0 +1,35 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables (if you add later)
+.env
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Flask specific
+instance/
+.webassets-cache
+
+# Testing
+.pytest_cache/
+
+# Coverage
+.coverage
+htmlcov/
